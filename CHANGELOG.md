@@ -2,6 +2,13 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.34](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.33...v1.0.34) (2026-11-30)
+
+### :repeat: Chores
+
+* **deps:** update dependency infection/infection to ^0.35.14 ([379ac94](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/379ac94d662c2b35b6c56c3e056334824080ccdc))
+* **deps:** update lefthook hook images ([e29e68e](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/e29e68e516c1174cc33b4d0e395e49c5c246a064))
+
 ## [1.0.33](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.32...v1.0.33) (2026-11-23)
 
 ### :bug: Fixes

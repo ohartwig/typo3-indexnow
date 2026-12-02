@@ -2,6 +2,12 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.35](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.34...v1.0.35) (2026-12-02)
+
+### :repeat: Chores
+
+* **deps:** update dependency infection/infection to ^0.35.15 ([8919ccf](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/8919ccf137a070f710ce6d3ddae4760ea9343546))
+
 ## [1.0.34](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.33...v1.0.34) (2026-11-30)
 
 ### :repeat: Chores

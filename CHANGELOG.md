@@ -2,6 +2,12 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.36](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.35...v1.0.36) (2026-12-03)
+
+### :bug: Fixes
+
+* **deps:** update dependency guzzlehttp/guzzle to ^7.17.2 ([3e0fbc8](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/3e0fbc88822e175ac85ac43ad08b9b7c96885f9d))
+
 ## [1.0.35](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.34...v1.0.35) (2026-12-02)
 
 ### :repeat: Chores

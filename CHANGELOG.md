@@ -2,6 +2,12 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.37](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.36...v1.0.37) (2026-12-05)
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan to ^2.4.0 ([ba8cf57](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/ba8cf5708775951f2f63d59283d03710683a6d86))
+
 ## [1.0.36](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.35...v1.0.36) (2026-12-03)
 
 ### :bug: Fixes

@@ -2,6 +2,16 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.41](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.40...v1.0.41) (2026-12-17)
+
+### :bug: Fixes
+
+* **deps:** update dependency guzzlehttp/guzzle to ^7.19.0 ([967ee28](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/967ee282962700caf5f49a7f3c15d8a0bfc30441))
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao ([eb453ed](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/eb453edc58075f4b3f44238c08e713dcf8c7d8e6))
+
 ## [1.0.40](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.39...v1.0.40) (2026-12-14)
 
 ### :repeat: Chores

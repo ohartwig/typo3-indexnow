@@ -2,6 +2,14 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.43](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.42...v1.0.43) (2026-12-23)
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan to ^2.4.1 ([c98d271](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/c98d271203fc12ef5048ccf29a261c26762e7af5))
+* **deps:** update lefthook hook images ([b2e7871](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/b2e7871ddfd779fe43a5892788fa976714768fd3))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.143-8.5 ([c6b9f0a](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/c6b9f0ace5ea0882e6f3b9b72d3d19cfe54f5899))
+
 ## [1.0.42](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.41...v1.0.42) (2026-12-17)
 
 ### :bug: Fixes

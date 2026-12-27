@@ -2,6 +2,16 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.44](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.43...v1.0.44) (2026-12-27)
+
+### :bug: Fixes
+
+* **deps:** update dependency guzzlehttp/guzzle to ^7.19.2 ([f296c79](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/f296c79af2617189e9d0e374fd7ee7a2fd7b471c))
+
+### :repeat: Continuous Integrations
+
+* drop the packagist-submit include ([8c1c342](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/commit/8c1c342d55aa1d0f3d781a0557dfc9174c53e491))
+
 ## [1.0.43](https://git.ole-hartwig.eu/ai-ready-platform/platform/typo3-indexnow/compare/v1.0.42...v1.0.43) (2026-12-23)
 
 ### :repeat: Chores
